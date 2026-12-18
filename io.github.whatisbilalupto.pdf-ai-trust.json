@@ -1,0 +1,33 @@
+[
+  {
+    "name": "io.github.whatisbilalupto.pdf-ai-trust",
+    "description": "Generates ISO 19005-3 PDF/A-3b files with a cryptographically bound (Ed25519 + RFC 8785 JCS) canonical Markdown layer for verifiable AI/RAG ingestion. Supply your Ed25519 private key at build time via -Dai.trust.private.key=<path> or the AI_TRUST_PRIVATE_KEY environment variable (private keys are never embedded in PDFs), and host the matching X.509 SPKI public key at a public HTTPS URL (e.g., https://<domain>/.well-known/pdf-ai-trust/public.pem) so consumers can validate signatures and key_id fingerprints.",
+    "keywords": [
+      "pdf",
+      "pdf-a3",
+      "ai",
+      "markdown",
+      "ed25519",
+      "sha256",
+      "cryptography",
+      "verification",
+      "rag",
+      "trust"
+    ],
+    "homepage": "https://github.com/whatisbilalupto/AI-pdf",
+    "license": "Apache-2.0",
+    "vers": "1.0.0",
+    "deps": [
+      {
+        "name": "org.dita.base",
+        "req": ">=4.0.0"
+      },
+      {
+        "name": "org.dita.pdf2",
+        "req": ">=4.0.0"
+      }
+    ],
+    "url": "https://github.com/whatisbilalupto/AI-pdf/releases/download/v1.0.0/io.github.whatisbilalupto.pdf-ai-trust-1.0.0.zip",
+    "cksum": "db4f919a459fd85c326de0d923f392d749da404ec9343b5bad377ad6023c0865"
+  }
+]
